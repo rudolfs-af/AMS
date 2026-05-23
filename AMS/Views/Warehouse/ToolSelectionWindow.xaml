@@ -1,0 +1,71 @@
+﻿<Window x:Class="AMS.Views.Warehouse.ToolSelectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Select Tools"
+        Height="400"
+        Width="600">
+
+	<Grid Margin="10">
+
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>	<!-- Search -->
+			<RowDefinition/>				<!-- List -->
+			<RowDefinition Height="Auto"/>	<!-- Button -->
+		</Grid.RowDefinitions>
+
+		<!-- Search -->
+		<TextBox x:Name="SearchBox"
+				 Margin="5"
+				 Height="25"
+				 TextChanged="SearchBox_TextChanged"/>
+
+		<!-- List -->
+		<DataGrid x:Name="ToolsGrid"
+                  Grid.Row="1"
+                  AutoGenerateColumns="False"
+                  SelectionMode="Extended"
+                  Margin="5">
+
+			<DataGrid.RowStyle>
+				<Style TargetType="DataGridRow">
+					<Style.Triggers>
+
+						<!-- Inactive -->
+						<DataTrigger Binding="{Binding IsActive}" Value="False">
+							<Setter Property="Foreground" Value="Gray"/>
+						</DataTrigger>
+
+						<!-- Overdue -->
+						<DataTrigger Binding="{Binding CalibrationStatus}" Value="Overdue">
+							<Setter Property="Background" Value="#E74C3C"/>
+							<Setter Property="Foreground" Value="White"/>
+						</DataTrigger>
+
+						<!-- Due soon -->
+						<DataTrigger Binding="{Binding CalibrationStatus}" Value="Due Soon">
+							<Setter Property="Background" Value="#F39C12"/>
+						</DataTrigger>
+
+					</Style.Triggers>
+				</Style>
+			</DataGrid.RowStyle>
+
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="Serial" Binding="{Binding SerialNumber}" Width="*"/>
+				<DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+				<DataGridTextColumn Header="Location" Binding="{Binding WarehouseLocation.Code}" Width="*"/>
+				<DataGridTextColumn Header="Calibration Due" Binding="{Binding CalibrationDueDate}" Width="*"/>
+			</DataGrid.Columns>
+
+		</DataGrid>
+
+		<!-- CONFIRM btn -->
+		<Button Grid.Row="2"
+                Content="Confirm"
+                Width="120"
+                HorizontalAlignment="Right"
+                Margin="5"
+                Click="Confirm_Click"/>
+
+	</Grid>
+</Window>

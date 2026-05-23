@@ -1,0 +1,34 @@
+﻿<Window x:Class="AMS.Views.Warehouse.ToolTypeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tool Types"
+        Height="400"
+        Width="400"
+        WindowStartupLocation="CenterOwner">
+
+<DockPanel Margin="10">
+
+    <!-- ADD -->
+    <StackPanel DockPanel.Dock="Top"
+                Orientation="Horizontal"
+                Margin="0,0,0,10">
+        <TextBox x:Name="NameBox" Width="200" Margin="0,0,10,0"/>
+        <Button Content="Add"
+                Style="{StaticResource PrimaryButton}"
+                Width="80" 
+                Click="Add_Click"/>
+    </StackPanel>
+
+    <!-- DELETE -->
+    <Button DockPanel.Dock="Bottom"
+            Style="{StaticResource DangerButton}"
+            Content="Delete"
+            Height="30"
+            Margin="0,10,0,0"
+            Click="Delete_Click"/>
+
+    <!-- LIST (FILL LAST) -->
+    <ListBox x:Name="TypesList"/>
+    
+</DockPanel>
+</Window>

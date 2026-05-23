@@ -1,0 +1,53 @@
+﻿<UserControl x:Class="AMS.Views.Maintenance.WorkTaskListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AMS.Views.Maintenance"
+        mc:Ignorable="d"
+        d:DesignHeight="400" d:DesignWidth="600">
+
+	<Grid Margin="10">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+		</Grid.RowDefinitions>
+
+		<StackPanel Orientation="Horizontal" Margin="0,5,10,5">
+
+			<Button Content="Add Task"
+					Width="120"
+					Margin="0,0,10,0"
+					Click="Add_Click"/>
+
+			<Button Content="Edit Task"
+					Width="120"
+					Margin="0,0,10,0"
+					Click="Edit_Click"/>
+
+		</StackPanel>
+
+		<DataGrid x:Name="WorkTasksDataGrid"
+                  Grid.Row="1"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+				  SelectionMode="Single"
+				  MouseDoubleClick="WorkTaskDataGrid_DoubleClick"
+                  Margin="0,10,0,0">
+
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="Name" Binding="{Binding WorkTaskName}" Width="*"/>
+				<DataGridTextColumn Header="Duration" Binding="{Binding Duration}" Width="100"/>
+				<DataGridTextColumn Header="Model" Binding="{Binding AircraftModel.AircraftModelName}" Width="150"/>
+				<DataGridTemplateColumn Header="Delete" Width="80">
+					<DataGridTemplateColumn.CellTemplate>
+						<DataTemplate>
+							<Button Content="Delete" Tag="{Binding Id}" Click="Delete_Click"/>
+						</DataTemplate>
+					</DataGridTemplateColumn.CellTemplate>
+				</DataGridTemplateColumn>
+			</DataGrid.Columns>
+
+		</DataGrid>
+	</Grid>
+</UserControl>

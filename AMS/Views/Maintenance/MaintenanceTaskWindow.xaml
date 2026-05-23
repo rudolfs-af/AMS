@@ -1,0 +1,126 @@
+﻿<Window x:Class="AMS.Views.Maintenance.MaintenanceTaskWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Maintenance Task"
+        Height="800"
+        Width="600">
+
+	<Grid Margin="10">
+		<ScrollViewer VerticalScrollBarVisibility="Auto">
+			<StackPanel>
+
+				<!-- Task Code -->
+				<TextBlock x:Name="TaskCodeLabel" Text="Task Code" FontWeight="Bold"/>
+				<TextBlock x:Name="TaskCodeTextBlock" Margin="0,0,0,10"/>
+
+				<!-- Aircraft -->
+				<TextBlock Text="Aircraft"/>
+				<ComboBox x:Name="AircraftComboBox"
+                          Margin="0,0,0,10"
+                          SelectionChanged="AircraftComboBox_SelectionChanged"/>
+
+				<!-- Work Package -->
+				<TextBlock Text="Work Package"/>
+				<ComboBox x:Name="WorkPackageComboBox"
+                          Margin="0,0,0,10"
+                          SelectionChanged="WorkPackageComboBox_SelectionChanged"
+                          DisplayMemberPath="WorkPackageName"
+                          SelectedValuePath="Id"/>
+
+				<!-- Work Tasks -->
+				<Grid Margin="0,0,0,10">
+					<Grid.ColumnDefinitions>
+						<ColumnDefinition/>
+						<ColumnDefinition Width="Auto"/>
+					</Grid.ColumnDefinitions>
+
+					<ListBox x:Name="WorkTasksListBox"
+							 Grid.Column="0"
+							 DisplayMemberPath="WorkTaskName"
+							 Height="120"
+							 SelectionMode="Multiple"
+							 IsEnabled="False"
+							 Margin="0,0,10,0"/>
+
+					<Button Content="Select&#10;Tasks"
+							Grid.Column="1"
+							Width="60"
+							VerticalAlignment="Stretch"
+							Click="SelectWorkTasks_Click"/>
+				</Grid>
+
+				<!-- Tools -->
+				<GroupBox Header="Tools" Margin="0,0,0,15">
+					<StackPanel Margin="5">
+
+						<StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+							<Button Content="List of Tools"
+                                    Width="140"
+                                    Margin="0,0,10,0"
+                                    Click="ManageToolTypes_Click"/>
+
+							<Button Content="Assign Tools"
+                                    Width="80"
+                                    Click="AssignTools_Click"/>
+						</StackPanel>
+
+					</StackPanel>
+				</GroupBox>
+
+				<!-- Description -->
+				<TextBlock Text="Description"/>
+				<Grid Margin="0,0,0,10">
+					<Grid.ColumnDefinitions>
+						<ColumnDefinition/>
+						<ColumnDefinition Width="Auto"/>
+					</Grid.ColumnDefinitions>
+
+					<TextBox x:Name="DescriptionTextBox"
+							 Grid.Column="0"
+							 Margin="0,0,10,0"
+							 AcceptsReturn="True"
+							 Height="60"/>
+
+					<Button Content="Open"
+							Grid.Column="1"
+							Width="60"
+							VerticalAlignment="Stretch"
+							Click="OpenDescription_Click"/>
+				</Grid>
+
+				<!-- Personnel -->
+				<TextBlock Text="Personnel"/>
+				<ListBox x:Name="PersonnelListBox"
+                         DisplayMemberPath="FullName"
+                         SelectionMode="Multiple"
+                         Height="80"
+                         Margin="0,0,0,10"/>
+
+				<!-- Scheduled Date -->
+				<TextBlock Text="Scheduled Date"/>
+				<DatePicker x:Name="ScheduledDatePicker"
+                            Margin="0,0,0,10"
+                            SelectedDateChanged="ScheduledDatePicker_SelectedDateChanged"/>
+
+				<!-- Due Date -->
+				<TextBlock Text="Due Date"/>
+				<DatePicker x:Name="DueDatePicker"
+                            Margin="0,0,0,10"
+                            SelectedDateChanged="DueDatePicker_SelectedDateChanged"/>
+
+				<!-- Status -->
+				<TextBlock Text="Status"/>
+				<ComboBox x:Name="StatusComboBox"
+                          Margin="0,0,0,15"/>
+
+				<!-- Save -->
+				<Button x:Name="CreateTaskButton"
+                        Content="Save Task"
+                        Height="40"
+                        Margin="0,10,0,10"
+                        Click="CreateTask_Click"/>
+
+			</StackPanel>
+		</ScrollViewer>
+	</Grid>
+</Window>

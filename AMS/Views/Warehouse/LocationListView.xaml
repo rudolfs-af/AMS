@@ -1,0 +1,54 @@
+﻿<UserControl x:Class="AMS.Views.Warehouse.LocationListView"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+	<Grid Margin="10">
+
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition/>
+		</Grid.RowDefinitions>
+
+		<TextBlock Text="Warehouse Locations"
+			   FontSize="18"
+			   FontWeight="Bold"
+			   Margin="0,0,0,10"/>
+
+		<Grid x:Name="ActionPanel" Grid.Row="1" Margin="0,0,0,10">
+			<Grid.ColumnDefinitions>
+				<ColumnDefinition/>
+				<ColumnDefinition Width="Auto"/>
+			</Grid.ColumnDefinitions>
+
+			<StackPanel Orientation="Horizontal">
+
+				<Button Content="Add" Width="80" Margin="5" Click="Add_Click"/>
+				<Button Content="Edit" Width="80" Margin="5" Click="Edit_Click"/>
+
+			</StackPanel>
+
+			<Button Content="Delete"
+				Grid.Column="1"
+				Width="80"
+				Margin="5"
+				Background="#C0392B"
+				Foreground="White"
+				Click="Delete_Click"/>
+
+		</Grid>
+
+		<DataGrid Grid.Row="2"
+			  x:Name="LocationsGrid"
+			  AutoGenerateColumns="False"
+			  IsReadOnly="True">
+
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="Code" Binding="{Binding Code}" Width="*"/>
+				<DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="2*"/>
+			</DataGrid.Columns>
+
+		</DataGrid>
+
+	</Grid>
+</UserControl>

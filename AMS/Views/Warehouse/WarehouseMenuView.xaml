@@ -1,0 +1,55 @@
+﻿<UserControl x:Class="AMS.Views.Warehouse.WarehouseMenuView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+	<Grid>
+		<StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+
+			<Button Content="Consumables"
+                    Width="200"
+                    Height="40"
+                    Margin="5"
+                    Click="Consumables_Click"/>
+
+			<Button x:Name="ManageConsumablesButton"
+                    Content="Manage Consumables"
+                    Width="200"
+                    Height="40"
+                    Margin="5"
+                    Click="ManageConsumables_Click"/>
+
+			<Button Content="Tools"
+                    Width="200"
+                    Height="40"
+                    Margin="5"
+                    Click="Tools_Click"/>
+
+			<Button x:Name="ManageToolsButton"
+                    Content="Manage Tools"
+                    Width="200"
+                    Height="40"
+                    Margin="5"
+                    Click="ManageTools_Click"/>
+
+			<Button Content="Spare Parts"
+                    Width="200"
+                    Height="40"
+                    Margin="5"
+                    Click="SpareParts_Click"/>
+
+			<Button x:Name="ManageSparePartsButton"
+                    Content="Manage Spare Parts"
+                    Width="200"
+                    Height="40"
+                    Margin="5"
+                    Click="ManageSpareParts_Click"/>
+
+			<Button Content="Locations"
+                    Width="200"
+                    Height="40"
+                    Margin="5"
+                    Click="Locations_Click"/>
+
+		</StackPanel>
+	</Grid>
+</UserControl>

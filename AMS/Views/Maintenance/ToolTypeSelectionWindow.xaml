@@ -1,0 +1,41 @@
+﻿<Window x:Class="AMS.Views.Maintenance.ToolTypeSelectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tool Types"
+        Height="400"
+        Width="300">
+
+	<Grid Margin="10">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="Auto"/>
+		</Grid.RowDefinitions>
+
+		<!-- Search -->
+		<TextBox x:Name="ToolTypeSearchBox"
+                 Height="25"
+                 Margin="0,0,0,5"
+                 TextChanged="ToolTypeSearchBox_TextChanged"/>
+
+		<!-- List -->
+		<ListBox x:Name="ToolTypesListBox"
+                 Grid.Row="1">
+
+			<ListBox.ItemTemplate>
+				<DataTemplate>
+					<CheckBox Content="{Binding Name}"
+                              IsChecked="{Binding IsSelected, Mode=TwoWay}"/>
+				</DataTemplate>
+			</ListBox.ItemTemplate>
+
+		</ListBox>
+
+		<!-- Save -->
+		<Button Content="Save"
+                Grid.Row="2"
+                Height="30"
+                Margin="0,10,0,0"
+                Click="Save_Click"/>
+	</Grid>
+</Window>

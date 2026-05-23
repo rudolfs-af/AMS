@@ -1,0 +1,157 @@
+﻿<Window x:Class="AMS.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AMS.Views"
+        mc:Ignorable="d"
+        Loaded="MainWindow_Loaded"
+        Title="AMS"
+        Height="450"
+        Width="800">
+
+	<Grid Background="White">
+
+		<!-- ROWS -->
+		<Grid.RowDefinitions>
+			<RowDefinition Height="60"/>
+			<RowDefinition Height="25"/>
+			<RowDefinition/>
+		</Grid.RowDefinitions>
+
+		<!-- TOP -->
+		<Grid Grid.Row="0" Background="#2C3E50">
+
+			<Grid>
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition Width="Auto"/>
+					<ColumnDefinition Width="*"/>
+					<ColumnDefinition Width="Auto"/>
+				</Grid.ColumnDefinitions>
+
+				<StackPanel Grid.Column="2"
+					Orientation="Horizontal"
+					VerticalAlignment="Center"
+					Margin="0,0,15,0">
+
+					<TextBlock x:Name="UserTextBlock"
+					   Text="User"
+					   Foreground="White"
+					   FontSize="16"
+					   VerticalAlignment="Center"
+					   Margin="0,0,12,0"/>
+
+					<Button Content="Logout"
+					Height="28"
+					Padding="10,0"
+					Click="Logout_Click"/>
+				</StackPanel>
+			</Grid>
+
+			<TextBlock Text="Latvian Air Force"
+			   Foreground="White"
+			   FontSize="26"
+			   FontWeight="Bold"
+			   VerticalAlignment="Center"
+			   HorizontalAlignment="Center"/>
+		</Grid>
+
+		<Grid Grid.Row="1" Background="#34495E">
+			<StackPanel x:Name="BreadcrumbPanel"
+						Orientation="Horizontal"
+						VerticalAlignment="Center"
+						Margin="10,0"/>
+		</Grid>
+
+		<Grid Grid.Row="2">
+
+			<Grid x:Name="DashboardGrid">
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition />
+					<ColumnDefinition />
+					<ColumnDefinition />
+					<ColumnDefinition />
+				</Grid.ColumnDefinitions>
+
+				<!-- MAINTENANCE -->
+				<Button x:Name="MaintenanceButton"
+						Grid.Column="0" 
+						Margin="10"
+						Click="Maintenance_Click"
+						Cursor="Hand"
+						Background="#34495E"
+						Foreground="White"
+						BorderThickness="0">
+					<Grid>
+						<TextBlock Text="MAINTENANCE"
+								   FontSize="20"
+								   FontWeight="Bold"
+								   VerticalAlignment="Top"
+								   Margin="10"/>
+					</Grid>
+				</Button>
+
+				<!-- PERSONNEL -->
+				<Button x:Name="PersonnelButton"
+						Grid.Column="1" 
+						Margin="10"
+						Click="Personnel_Click"
+						Cursor="Hand"
+						Background="#34495E"
+						Foreground="White"
+						BorderThickness="0">
+					<Grid>
+						<TextBlock Text="PERSONNEL"
+								   FontSize="20"
+								   FontWeight="Bold"
+								   VerticalAlignment="Top"
+								   Margin="10"/>
+					</Grid>
+				</Button>
+
+				<!-- AIRCRAFT -->
+				<Button x:Name="AircraftButton"
+						Grid.Column="2" 
+						Margin="10"
+						Click="Aircraft_Click"
+						Cursor="Hand"
+						Background="#34495E"
+						Foreground="White"
+						BorderThickness="0">
+					<Grid>
+						<TextBlock Text="AIRCRAFT"
+								   FontSize="20"
+								   FontWeight="Bold"
+								   VerticalAlignment="Top"
+								   Margin="10"/>
+					</Grid>
+				</Button>
+
+				<!-- WAREHOUSE -->
+				<Button x:Name="WarehouseButton"
+						Grid.Column="3"
+						Margin="10"
+						Click="Warehouse_Click"
+						Cursor="Hand"
+						Background="#34495E"
+						Foreground="White"
+						BorderThickness="0">
+					<Grid>
+						<TextBlock Text="WAREHOUSE"
+								   FontSize="20"
+								   FontWeight="Bold"
+								   VerticalAlignment="Top"
+								   Margin="10"/>
+					</Grid>
+				</Button>
+			</Grid>
+
+			<ContentControl x:Name="MainContent"
+							Visibility="Collapsed"
+							HorizontalAlignment="Stretch"
+							VerticalAlignment="Stretch"/>
+
+		</Grid>
+
+	</Grid>
+</Window>

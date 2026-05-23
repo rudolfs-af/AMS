@@ -1,0 +1,64 @@
+﻿<Window x:Class="AMS.Views.Aircraft.AircraftWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Aircraft" Height="400" Width="400">
+
+	<Grid Margin="10">
+
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition />
+		</Grid.RowDefinitions>
+
+		<StackPanel Grid.Row="0" Margin="0,5">
+			<TextBlock Text="Registration"/>
+			<TextBox x:Name="RegistrationTextBox"/>
+		</StackPanel>
+
+		<StackPanel Grid.Row="1" Margin="0,5">
+			<TextBlock Text="Aircraft Model"/>
+			<ComboBox x:Name="AircraftModelComboBox"
+              DisplayMemberPath="AircraftModelName"/>
+		</StackPanel>
+
+		<StackPanel Grid.Row="2" Margin="0,5">
+			<TextBlock Text="Serial Number"/>
+			<TextBox x:Name="SerialNumberTextBox"/>
+		</StackPanel>
+
+		<StackPanel Grid.Row="3" Margin="0,5">
+			<TextBlock Text="Year"/>
+			<TextBox x:Name="YearTextBox"/>
+		</StackPanel>
+
+		<StackPanel Grid.Row="4" Margin="0,5">
+			<TextBlock Text="Flight Time (h)"/>
+			<TextBox x:Name="FlightMinutesTextBox"/>
+		</StackPanel>
+
+		<StackPanel Grid.Row="5" Margin="0,5">
+			<TextBlock Text="Landings"/>
+			<TextBox x:Name="LandingsTextBox"/>
+		</StackPanel>
+
+		<CheckBox x:Name="IsActiveCheckBox"
+                  Content="Active"
+                  Grid.Row="6"
+                  Margin="0,5"/>
+
+		<Button Content="Save"
+                Grid.Row="7"
+				Margin="0,15,0,0"
+                Height="40"
+                Click="Save_Click"/>
+
+	</Grid>
+
+</Window>

@@ -1,0 +1,453 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph GraphDirection="LeftToRight" xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="Database" Label="AMS_DB" Category="Database" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="dbo" Label="dbo" Category="Schema" Group="Expanded" />
+    <Node Id="Aircraft" Label="Aircraft" Category="Table" Group="Collapsed" />
+    <Node Id="Aircraft_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="Aircraft_Registration" Label="Registration nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Aircraft_SerialNumber" Label="SerialNumber nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Aircraft_YearOfManufacture" Label="YearOfManufacture int" Category="NOT NULL" Description="int" />
+    <Node Id="Aircraft_IsActive" Label="IsActive bit" Category="NOT NULL" Description="bit" />
+    <Node Id="Aircraft_TotalFlightMinutes" Label="TotalFlightMinutes int" Category="NOT NULL" Description="int" />
+    <Node Id="Aircraft_TotalLandings" Label="TotalLandings int" Category="NOT NULL" Description="int" />
+    <Node Id="Aircraft_AircraftModelId" Label="AircraftModelId int" Category="FK" Description="int" />
+    <Node Id="AircraftModel" Label="AircraftModel" Category="Table" Group="Collapsed" />
+    <Node Id="AircraftModel_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="AircraftModel_AircraftModelName" Label="AircraftModelName nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="CrewRole" Label="CrewRole" Category="Table" Group="Collapsed" />
+    <Node Id="CrewRole_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="CrewRole_Name" Label="Name nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="CrewRole_IsUnique" Label="IsUnique bit" Category="NOT NULL" Description="bit" />
+    <Node Id="Flight" Label="Flight" Category="Table" Group="Collapsed" />
+    <Node Id="Flight_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="Flight_AircraftId" Label="AircraftId int" Category="FK" Description="int" />
+    <Node Id="Flight_DepartureAirport" Label="DepartureAirport nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Flight_ArrivalAirport" Label="ArrivalAirport nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Flight_ATD" Label="ATD datetime2" Category="NOT NULL" Description="datetime2" />
+    <Node Id="Flight_ATA" Label="ATA datetime2" Category="NOT NULL" Description="datetime2" />
+    <Node Id="Flight_Landings" Label="Landings int" Category="NOT NULL" Description="int" />
+    <Node Id="Flight_FlightTimeMinutes" Label="FlightTimeMinutes int" Category="NOT NULL" Description="int" />
+    <Node Id="Flight_GroundTimeMinutes" Label="GroundTimeMinutes int" Category="NOT NULL" Description="int" />
+    <Node Id="Flight_CreatedAt" Label="CreatedAt datetime2" Category="NOT NULL" Description="datetime2" />
+    <Node Id="FlightCrewAssignments" Label="FlightCrewAssignments" Category="Table" Group="Collapsed" />
+    <Node Id="FlightCrewAssignments_FlightId" Label="FlightId int" Category="PK" Description="int" />
+    <Node Id="FlightCrewAssignments_PersonnelId" Label="PersonnelId int" Category="PK" Description="int" />
+    <Node Id="FlightCrewAssignments_Role" Label="Role int" Category="NOT NULL" Description="int" />
+    <Node Id="FlightCrewAssignments_CrewRoleEntityId" Label="CrewRoleEntityId int" Category="FK" Description="int" />
+    <Node Id="InventoryItem" Label="InventoryItem" Category="Table" Group="Collapsed" />
+    <Node Id="InventoryItem_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="InventoryItem_IsCalibrated" Label="IsCalibrated bit" Category="NULL" Description="bit" />
+    <Node Id="InventoryItem_PartNumber" Label="PartNumber nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_Name" Label="Name nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_Manufacturer" Label="Manufacturer nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_IsActive" Label="IsActive bit" Category="NOT NULL" Description="bit" />
+    <Node Id="InventoryItem_WarehouseLocationId" Label="WarehouseLocationId int" Category="FK" Description="int" />
+    <Node Id="InventoryItem_SerialNumber" Label="SerialNumber nvarchar(max)" Category="NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_LastCalibrationDate" Label="LastCalibrationDate datetime2" Category="NULL" Description="datetime2" />
+    <Node Id="InventoryItem_CalibrationDueDate" Label="CalibrationDueDate datetime2" Category="NULL" Description="datetime2" />
+    <Node Id="InventoryItem_ItemType" Label="ItemType nvarchar(13)" Category="NOT NULL" Description="nvarchar(13)" />
+    <Node Id="InventoryItem_MinimumStockLevel" Label="MinimumStockLevel int" Category="NULL" Description="int" />
+    <Node Id="InventoryItem_QuantityInStock" Label="QuantityInStock int" Category="NULL" Description="int" />
+    <Node Id="InventoryItem_CalibrationDate" Label="CalibrationDate datetime2" Category="NULL" Description="datetime2" />
+    <Node Id="InventoryItem_CalibrationLocation" Label="CalibrationLocation nvarchar(max)" Category="NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_InventoryNumber" Label="InventoryNumber nvarchar(max)" Category="NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_Model" Label="Model nvarchar(max)" Category="NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_Remarks" Label="Remarks nvarchar(max)" Category="NULL" Description="nvarchar(max)" />
+    <Node Id="InventoryItem_ToolTypeId" Label="ToolTypeId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceAssignment" Label="MaintenanceAssignment" Category="Table" Group="Collapsed" />
+    <Node Id="MaintenanceAssignment_MaintenanceTaskId" Label="MaintenanceTaskId int" Category="PK" Description="int" />
+    <Node Id="MaintenanceAssignment_PersonnelId" Label="PersonnelId int" Category="PK" Description="int" />
+    <Node Id="MaintenanceTask" Label="MaintenanceTask" Category="Table" Group="Collapsed" />
+    <Node Id="MaintenanceTask_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="MaintenanceTask_TaskCode" Label="TaskCode nvarchar(450)" Category="NOT NULL" Description="nvarchar(450)" />
+    <Node Id="MaintenanceTask_Description" Label="Description nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="MaintenanceTask_WorkPackageId" Label="WorkPackageId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceTask_ScheduledDate" Label="ScheduledDate datetime2" Category="NOT NULL" Description="datetime2" />
+    <Node Id="MaintenanceTask_DueDate" Label="DueDate datetime2" Category="NULL" Description="datetime2" />
+    <Node Id="MaintenanceTask_CompletedDate" Label="CompletedDate datetime2" Category="NULL" Description="datetime2" />
+    <Node Id="MaintenanceTask_Status" Label="Status int" Category="NOT NULL" Description="int" />
+    <Node Id="MaintenanceTask_AircraftId" Label="AircraftId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceTaskTools" Label="MaintenanceTaskTools" Category="Table" Group="Collapsed" />
+    <Node Id="MaintenanceTaskTools_MaintenanceTaskId" Label="MaintenanceTaskId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceTaskTools_ToolTypeId" Label="ToolTypeId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceTaskTools_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="MaintenanceTaskToolTypes" Label="MaintenanceTaskToolTypes" Category="Table" Group="Collapsed" />
+    <Node Id="MaintenanceTaskToolTypes_MaintenanceTaskId" Label="MaintenanceTaskId int" Category="PK" Description="int" />
+    <Node Id="MaintenanceTaskToolTypes_ToolTypeId" Label="ToolTypeId int" Category="PK" Description="int" />
+    <Node Id="MaintenanceTaskWorkTasks" Label="MaintenanceTaskWorkTasks" Category="Table" Group="Collapsed" />
+    <Node Id="MaintenanceTaskWorkTasks_MaintenanceTaskId" Label="MaintenanceTaskId int" Category="PK" Description="int" />
+    <Node Id="MaintenanceTaskWorkTasks_WorkTaskId" Label="WorkTaskId int" Category="PK" Description="int" />
+    <Node Id="MaintenanceToolAssignments" Label="MaintenanceToolAssignments" Category="Table" Group="Collapsed" />
+    <Node Id="MaintenanceToolAssignments_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="MaintenanceToolAssignments_MaintenanceTaskId" Label="MaintenanceTaskId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceToolAssignments_ToolId" Label="ToolId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceToolAssignments_PersonnelId" Label="PersonnelId int" Category="FK" Description="int" />
+    <Node Id="MaintenanceToolAssignments_AssignedAt" Label="AssignedAt datetime2" Category="NOT NULL" Description="datetime2" />
+    <Node Id="MaintenanceToolAssignments_ReturnedAt" Label="ReturnedAt datetime2" Category="NULL" Description="datetime2" />
+    <Node Id="MaintenanceToolAssignments_Notes" Label="Notes nvarchar(max)" Category="NULL" Description="nvarchar(max)" />
+    <Node Id="MaintenanceToolAssignments_ToolSerialNumber" Label="ToolSerialNumber nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="MaintenanceToolAssignments_PersonnelName" Label="PersonnelName nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Personnel" Label="Personnel" Category="Table" Group="Collapsed" />
+    <Node Id="Personnel_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="Personnel_PersonnelNumber" Label="PersonnelNumber nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Personnel_FirstName" Label="FirstName nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Personnel_LastName" Label="LastName nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Personnel_LicenseNumber" Label="LicenseNumber nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="Personnel_IsActive" Label="IsActive bit" Category="NOT NULL" Description="bit" />
+    <Node Id="Role" Label="Role" Category="Table" Group="Collapsed" />
+    <Node Id="Role_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="Role_RoleName" Label="RoleName nvarchar(450)" Category="NOT NULL" Description="nvarchar(450)" />
+    <Node Id="Role_CanManageMaintenance" Label="CanManageMaintenance bit" Category="NOT NULL" Description="bit" />
+    <Node Id="Role_CanManageWarehouse" Label="CanManageWarehouse bit" Category="NOT NULL" Description="bit" />
+    <Node Id="Role_CanManageAircraft" Label="CanManageAircraft bit" Category="NOT NULL" Description="bit" />
+    <Node Id="Role_CanManagePersonnel" Label="CanManagePersonnel bit" Category="NOT NULL" Description="bit" />
+    <Node Id="Role_CanManageRoles" Label="CanManageRoles bit" Category="NOT NULL" Description="bit" />
+    <Node Id="SparePartAssignments" Label="SparePartAssignments" Category="Table" Group="Collapsed" />
+    <Node Id="SparePartAssignments_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="SparePartAssignments_SparePartId" Label="SparePartId int" Category="FK" Description="int" />
+    <Node Id="SparePartAssignments_MaintenanceTaskId" Label="MaintenanceTaskId int" Category="FK" Description="int" />
+    <Node Id="SparePartAssignments_AssignedDate" Label="AssignedDate datetime2" Category="NOT NULL" Description="datetime2" />
+    <Node Id="SparePartAssignments_AssignedByUserId" Label="AssignedByUserId int" Category="NULL" Description="int" />
+    <Node Id="SparePartHistories" Label="SparePartHistories" Category="Table" Group="Collapsed" />
+    <Node Id="SparePartHistories_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="SparePartHistories_SparePartId" Label="SparePartId int" Category="FK" Description="int" />
+    <Node Id="SparePartHistories_ConditionAfter" Label="ConditionAfter int" Category="NULL" Description="int" />
+    <Node Id="SparePartHistories_ActionType" Label="ActionType int" Category="NOT NULL" Description="int" />
+    <Node Id="SparePartHistories_Date" Label="Date datetime2" Category="NOT NULL" Description="datetime2" />
+    <Node Id="SparePartHistories_AircraftId" Label="AircraftId int" Category="NULL" Description="int" />
+    <Node Id="SparePartHistories_MaintenanceTaskId" Label="MaintenanceTaskId int" Category="NULL" Description="int" />
+    <Node Id="SparePartHistories_Notes" Label="Notes nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="SparePartHistories_ChangedByUsername" Label="ChangedByUsername nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="SpareParts" Label="SpareParts" Category="Table" Group="Collapsed" />
+    <Node Id="SpareParts_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="SpareParts_SparePartTypeId" Label="SparePartTypeId int" Category="FK" Description="int" />
+    <Node Id="SpareParts_SerialNumber" Label="SerialNumber nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="SpareParts_Status" Label="Status int" Category="NOT NULL" Description="int" />
+    <Node Id="SpareParts_Condition" Label="Condition int" Category="NOT NULL" Description="int" />
+    <Node Id="SpareParts_CurrentAircraftId" Label="CurrentAircraftId int" Category="NULL" Description="int" />
+    <Node Id="SpareParts_WarehouseLocationId" Label="WarehouseLocationId int" Category="FK" Description="int" />
+    <Node Id="SparePartTypes" Label="SparePartTypes" Category="Table" Group="Collapsed" />
+    <Node Id="SparePartTypes_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="SparePartTypes_Name" Label="Name nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="SparePartTypes_PartNumber" Label="PartNumber nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="SparePartTypes_Manufacturer" Label="Manufacturer nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="SparePartTypes_Description" Label="Description nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="ToolTypes" Label="ToolTypes" Category="Table" Group="Collapsed" />
+    <Node Id="ToolTypes_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="ToolTypes_Name" Label="Name nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="UserAccount" Label="UserAccount" Category="Table" Group="Collapsed" />
+    <Node Id="UserAccount_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="UserAccount_Username" Label="Username nvarchar(450)" Category="NOT NULL" Description="nvarchar(450)" />
+    <Node Id="UserAccount_PasswordHash" Label="PasswordHash nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="UserAccount_IsActive" Label="IsActive bit" Category="NOT NULL" Description="bit" />
+    <Node Id="UserAccount_PersonnelId" Label="PersonnelId int" Category="FK" Description="int" />
+    <Node Id="UserAccount_RoleId" Label="RoleId int" Category="FK" Description="int" />
+    <Node Id="WarehouseLocation" Label="WarehouseLocation" Category="Table" Group="Collapsed" />
+    <Node Id="WarehouseLocation_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="WarehouseLocation_Code" Label="Code nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="WarehouseLocation_Description" Label="Description nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="WorkPackage" Label="WorkPackage" Category="Table" Group="Collapsed" />
+    <Node Id="WorkPackage_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="WorkPackage_WorkPackageName" Label="WorkPackageName nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="WorkPackage_Description" Label="Description nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="WorkPackage_AircraftModelId" Label="AircraftModelId int" Category="FK" Description="int" />
+    <Node Id="WorkPackage_Duration" Label="Duration float" Category="NULL" Description="float" />
+    <Node Id="WorkPackageWorkTask" Label="WorkPackageWorkTask" Category="Table" Group="Collapsed" />
+    <Node Id="WorkPackageWorkTask_WorkPackagesId" Label="WorkPackagesId int" Category="PK" Description="int" />
+    <Node Id="WorkPackageWorkTask_WorkTasksId" Label="WorkTasksId int" Category="PK" Description="int" />
+    <Node Id="WorkTask" Label="WorkTask" Category="Table" Group="Collapsed" />
+    <Node Id="WorkTask_Id" Label="Id int" Category="PK" Description="int" />
+    <Node Id="WorkTask_WorkTaskName" Label="WorkTaskName nvarchar(max)" Category="NOT NULL" Description="nvarchar(max)" />
+    <Node Id="WorkTask_Description" Label="Description nvarchar(max)" Category="NULL" Description="nvarchar(max)" />
+    <Node Id="WorkTask_Duration" Label="Duration float" Category="NULL" Description="float" />
+    <Node Id="WorkTask_AircraftModelId" Label="AircraftModelId int" Category="FK" Description="int" />
+    <Node Id="WorkTaskTools" Label="WorkTaskTools" Category="Table" Group="Collapsed" />
+    <Node Id="WorkTaskTools_WorkTaskId" Label="WorkTaskId int" Category="PK" Description="int" />
+    <Node Id="WorkTaskTools_ToolId" Label="ToolId int" Category="PK" Description="int" />
+    <Node Id="WorkTaskToolTypes" Label="WorkTaskToolTypes" Category="Table" Group="Collapsed" />
+    <Node Id="WorkTaskToolTypes_WorkTaskId" Label="WorkTaskId int" Category="PK" Description="int" />
+    <Node Id="WorkTaskToolTypes_ToolTypeId" Label="ToolTypeId int" Category="PK" Description="int" />
+  </Nodes>
+  <Links>
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="Database" Target="dbo" Category="Contains" />
+    <Link Source="dbo" Target="Aircraft" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_Id" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_Registration" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_SerialNumber" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_YearOfManufacture" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_IsActive" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_TotalFlightMinutes" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_TotalLandings" Category="Contains" />
+    <Link Source="Aircraft" Target="Aircraft_AircraftModelId" Category="Contains" />
+    <Link Source="Aircraft_AircraftModelId" Target="AircraftModel_Id" Label="FK_Aircraft_AircraftModel_AircraftModelId" Category="Foreign Key" />
+    <Link Source="dbo" Target="AircraftModel" Category="Contains" />
+    <Link Source="AircraftModel" Target="AircraftModel_Id" Category="Contains" />
+    <Link Source="AircraftModel" Target="AircraftModel_AircraftModelName" Category="Contains" />
+    <Link Source="dbo" Target="CrewRole" Category="Contains" />
+    <Link Source="CrewRole" Target="CrewRole_Id" Category="Contains" />
+    <Link Source="CrewRole" Target="CrewRole_Name" Category="Contains" />
+    <Link Source="CrewRole" Target="CrewRole_IsUnique" Category="Contains" />
+    <Link Source="dbo" Target="Flight" Category="Contains" />
+    <Link Source="Flight" Target="Flight_Id" Category="Contains" />
+    <Link Source="Flight" Target="Flight_AircraftId" Category="Contains" />
+    <Link Source="Flight" Target="Flight_DepartureAirport" Category="Contains" />
+    <Link Source="Flight" Target="Flight_ArrivalAirport" Category="Contains" />
+    <Link Source="Flight" Target="Flight_ATD" Category="Contains" />
+    <Link Source="Flight" Target="Flight_ATA" Category="Contains" />
+    <Link Source="Flight" Target="Flight_Landings" Category="Contains" />
+    <Link Source="Flight" Target="Flight_FlightTimeMinutes" Category="Contains" />
+    <Link Source="Flight" Target="Flight_GroundTimeMinutes" Category="Contains" />
+    <Link Source="Flight" Target="Flight_CreatedAt" Category="Contains" />
+    <Link Source="Flight_AircraftId" Target="Aircraft_Id" Label="FK_Flight_Aircraft_AircraftId" Category="Foreign Key" />
+    <Link Source="dbo" Target="FlightCrewAssignments" Category="Contains" />
+    <Link Source="FlightCrewAssignments" Target="FlightCrewAssignments_FlightId" Category="Contains" />
+    <Link Source="FlightCrewAssignments" Target="FlightCrewAssignments_PersonnelId" Category="Contains" />
+    <Link Source="FlightCrewAssignments" Target="FlightCrewAssignments_Role" Category="Contains" />
+    <Link Source="FlightCrewAssignments" Target="FlightCrewAssignments_CrewRoleEntityId" Category="Contains" />
+    <Link Source="FlightCrewAssignments_CrewRoleEntityId" Target="CrewRole_Id" Label="FK_FlightCrewAssignments_CrewRole_CrewRoleEntityId" Category="Foreign Key" />
+    <Link Source="FlightCrewAssignments_FlightId" Target="Flight_Id" Label="FK_FlightCrewAssignments_Flight_FlightId" Category="Foreign Key" />
+    <Link Source="FlightCrewAssignments_PersonnelId" Target="Personnel_Id" Label="FK_FlightCrewAssignments_Personnel_PersonnelId" Category="Foreign Key" />
+    <Link Source="dbo" Target="InventoryItem" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_Id" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_IsCalibrated" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_PartNumber" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_Name" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_Manufacturer" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_IsActive" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_WarehouseLocationId" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_SerialNumber" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_LastCalibrationDate" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_CalibrationDueDate" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_ItemType" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_MinimumStockLevel" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_QuantityInStock" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_CalibrationDate" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_CalibrationLocation" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_InventoryNumber" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_Model" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_Remarks" Category="Contains" />
+    <Link Source="InventoryItem" Target="InventoryItem_ToolTypeId" Category="Contains" />
+    <Link Source="InventoryItem_ToolTypeId" Target="ToolTypes_Id" Label="FK_InventoryItem_ToolTypes_ToolTypeId" Category="Foreign Key" />
+    <Link Source="InventoryItem_WarehouseLocationId" Target="WarehouseLocation_Id" Label="FK_InventoryItem_WarehouseLocation_WarehouseLocationId" Category="Foreign Key" />
+    <Link Source="dbo" Target="MaintenanceAssignment" Category="Contains" />
+    <Link Source="MaintenanceAssignment" Target="MaintenanceAssignment_MaintenanceTaskId" Category="Contains" />
+    <Link Source="MaintenanceAssignment" Target="MaintenanceAssignment_PersonnelId" Category="Contains" />
+    <Link Source="MaintenanceAssignment_MaintenanceTaskId" Target="MaintenanceTask_Id" Label="FK_MaintenanceAssignment_MaintenanceTask_MaintenanceTaskId" Category="Foreign Key" />
+    <Link Source="MaintenanceAssignment_PersonnelId" Target="Personnel_Id" Label="FK_MaintenanceAssignment_Personnel_PersonnelId" Category="Foreign Key" />
+    <Link Source="dbo" Target="MaintenanceTask" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_Id" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_TaskCode" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_Description" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_WorkPackageId" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_ScheduledDate" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_DueDate" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_CompletedDate" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_Status" Category="Contains" />
+    <Link Source="MaintenanceTask" Target="MaintenanceTask_AircraftId" Category="Contains" />
+    <Link Source="MaintenanceTask_AircraftId" Target="Aircraft_Id" Label="FK_MaintenanceTask_Aircraft_AircraftId" Category="Foreign Key" />
+    <Link Source="MaintenanceTask_WorkPackageId" Target="WorkPackage_Id" Label="FK_MaintenanceTask_WorkPackage_WorkPackageId" Category="Foreign Key" />
+    <Link Source="dbo" Target="MaintenanceTaskTools" Category="Contains" />
+    <Link Source="MaintenanceTaskTools" Target="MaintenanceTaskTools_MaintenanceTaskId" Category="Contains" />
+    <Link Source="MaintenanceTaskTools" Target="MaintenanceTaskTools_ToolTypeId" Category="Contains" />
+    <Link Source="MaintenanceTaskTools" Target="MaintenanceTaskTools_Id" Category="Contains" />
+    <Link Source="MaintenanceTaskTools_MaintenanceTaskId" Target="MaintenanceTask_Id" Label="FK_MaintenanceTaskTools_MaintenanceTask_MaintenanceTaskId" Category="Foreign Key" />
+    <Link Source="MaintenanceTaskTools_ToolTypeId" Target="ToolTypes_Id" Label="FK_MaintenanceTaskTools_ToolTypes_ToolTypeId" Category="Foreign Key" />
+    <Link Source="dbo" Target="MaintenanceTaskToolTypes" Category="Contains" />
+    <Link Source="MaintenanceTaskToolTypes" Target="MaintenanceTaskToolTypes_MaintenanceTaskId" Category="Contains" />
+    <Link Source="MaintenanceTaskToolTypes" Target="MaintenanceTaskToolTypes_ToolTypeId" Category="Contains" />
+    <Link Source="MaintenanceTaskToolTypes_MaintenanceTaskId" Target="MaintenanceTask_Id" Label="FK_MaintenanceTaskToolTypes_MaintenanceTask_MaintenanceTaskId" Category="Foreign Key" />
+    <Link Source="MaintenanceTaskToolTypes_ToolTypeId" Target="ToolTypes_Id" Label="FK_MaintenanceTaskToolTypes_ToolTypes_ToolTypeId" Category="Foreign Key" />
+    <Link Source="dbo" Target="MaintenanceTaskWorkTasks" Category="Contains" />
+    <Link Source="MaintenanceTaskWorkTasks" Target="MaintenanceTaskWorkTasks_MaintenanceTaskId" Category="Contains" />
+    <Link Source="MaintenanceTaskWorkTasks" Target="MaintenanceTaskWorkTasks_WorkTaskId" Category="Contains" />
+    <Link Source="MaintenanceTaskWorkTasks_MaintenanceTaskId" Target="MaintenanceTask_Id" Label="FK_MaintenanceTaskWorkTasks_MaintenanceTask_MaintenanceTaskId" Category="Foreign Key" />
+    <Link Source="MaintenanceTaskWorkTasks_WorkTaskId" Target="WorkTask_Id" Label="FK_MaintenanceTaskWorkTasks_WorkTask_WorkTaskId" Category="Foreign Key" />
+    <Link Source="dbo" Target="MaintenanceToolAssignments" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_Id" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_MaintenanceTaskId" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_ToolId" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_PersonnelId" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_AssignedAt" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_ReturnedAt" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_Notes" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_ToolSerialNumber" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments" Target="MaintenanceToolAssignments_PersonnelName" Category="Contains" />
+    <Link Source="MaintenanceToolAssignments_ToolId" Target="InventoryItem_Id" Label="FK_MaintenanceToolAssignments_InventoryItem_ToolId" Category="Foreign Key" />
+    <Link Source="MaintenanceToolAssignments_MaintenanceTaskId" Target="MaintenanceTask_Id" Label="FK_MaintenanceToolAssignments_MaintenanceTask_MaintenanceTaskId" Category="Foreign Key" />
+    <Link Source="MaintenanceToolAssignments_PersonnelId" Target="Personnel_Id" Label="FK_MaintenanceToolAssignments_Personnel_PersonnelId" Category="Foreign Key" />
+    <Link Source="dbo" Target="Personnel" Category="Contains" />
+    <Link Source="Personnel" Target="Personnel_Id" Category="Contains" />
+    <Link Source="Personnel" Target="Personnel_PersonnelNumber" Category="Contains" />
+    <Link Source="Personnel" Target="Personnel_FirstName" Category="Contains" />
+    <Link Source="Personnel" Target="Personnel_LastName" Category="Contains" />
+    <Link Source="Personnel" Target="Personnel_LicenseNumber" Category="Contains" />
+    <Link Source="Personnel" Target="Personnel_IsActive" Category="Contains" />
+    <Link Source="dbo" Target="Role" Category="Contains" />
+    <Link Source="Role" Target="Role_Id" Category="Contains" />
+    <Link Source="Role" Target="Role_RoleName" Category="Contains" />
+    <Link Source="Role" Target="Role_CanManageMaintenance" Category="Contains" />
+    <Link Source="Role" Target="Role_CanManageWarehouse" Category="Contains" />
+    <Link Source="Role" Target="Role_CanManageAircraft" Category="Contains" />
+    <Link Source="Role" Target="Role_CanManagePersonnel" Category="Contains" />
+    <Link Source="Role" Target="Role_CanManageRoles" Category="Contains" />
+    <Link Source="dbo" Target="SparePartAssignments" Category="Contains" />
+    <Link Source="SparePartAssignments" Target="SparePartAssignments_Id" Category="Contains" />
+    <Link Source="SparePartAssignments" Target="SparePartAssignments_SparePartId" Category="Contains" />
+    <Link Source="SparePartAssignments" Target="SparePartAssignments_MaintenanceTaskId" Category="Contains" />
+    <Link Source="SparePartAssignments" Target="SparePartAssignments_AssignedDate" Category="Contains" />
+    <Link Source="SparePartAssignments" Target="SparePartAssignments_AssignedByUserId" Category="Contains" />
+    <Link Source="SparePartAssignments_MaintenanceTaskId" Target="MaintenanceTask_Id" Label="FK_SparePartAssignments_MaintenanceTask_MaintenanceTaskId" Category="Foreign Key" />
+    <Link Source="SparePartAssignments_SparePartId" Target="SpareParts_Id" Label="FK_SparePartAssignments_SpareParts_SparePartId" Category="Foreign Key" />
+    <Link Source="dbo" Target="SparePartHistories" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_Id" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_SparePartId" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_ConditionAfter" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_ActionType" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_Date" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_AircraftId" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_MaintenanceTaskId" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_Notes" Category="Contains" />
+    <Link Source="SparePartHistories" Target="SparePartHistories_ChangedByUsername" Category="Contains" />
+    <Link Source="SparePartHistories_SparePartId" Target="SpareParts_Id" Label="FK_SparePartHistories_SpareParts_SparePartId" Category="Foreign Key" />
+    <Link Source="dbo" Target="SpareParts" Category="Contains" />
+    <Link Source="SpareParts" Target="SpareParts_Id" Category="Contains" />
+    <Link Source="SpareParts" Target="SpareParts_SparePartTypeId" Category="Contains" />
+    <Link Source="SpareParts" Target="SpareParts_SerialNumber" Category="Contains" />
+    <Link Source="SpareParts" Target="SpareParts_Status" Category="Contains" />
+    <Link Source="SpareParts" Target="SpareParts_Condition" Category="Contains" />
+    <Link Source="SpareParts" Target="SpareParts_CurrentAircraftId" Category="Contains" />
+    <Link Source="SpareParts" Target="SpareParts_WarehouseLocationId" Category="Contains" />
+    <Link Source="SpareParts_SparePartTypeId" Target="SparePartTypes_Id" Label="FK_SpareParts_SparePartTypes_SparePartTypeId" Category="Foreign Key" />
+    <Link Source="SpareParts_WarehouseLocationId" Target="WarehouseLocation_Id" Label="FK_SpareParts_WarehouseLocation_WarehouseLocationId" Category="Foreign Key" />
+    <Link Source="dbo" Target="SparePartTypes" Category="Contains" />
+    <Link Source="SparePartTypes" Target="SparePartTypes_Id" Category="Contains" />
+    <Link Source="SparePartTypes" Target="SparePartTypes_Name" Category="Contains" />
+    <Link Source="SparePartTypes" Target="SparePartTypes_PartNumber" Category="Contains" />
+    <Link Source="SparePartTypes" Target="SparePartTypes_Manufacturer" Category="Contains" />
+    <Link Source="SparePartTypes" Target="SparePartTypes_Description" Category="Contains" />
+    <Link Source="dbo" Target="ToolTypes" Category="Contains" />
+    <Link Source="ToolTypes" Target="ToolTypes_Id" Category="Contains" />
+    <Link Source="ToolTypes" Target="ToolTypes_Name" Category="Contains" />
+    <Link Source="dbo" Target="UserAccount" Category="Contains" />
+    <Link Source="UserAccount" Target="UserAccount_Id" Category="Contains" />
+    <Link Source="UserAccount" Target="UserAccount_Username" Category="Contains" />
+    <Link Source="UserAccount" Target="UserAccount_PasswordHash" Category="Contains" />
+    <Link Source="UserAccount" Target="UserAccount_IsActive" Category="Contains" />
+    <Link Source="UserAccount" Target="UserAccount_PersonnelId" Category="Contains" />
+    <Link Source="UserAccount" Target="UserAccount_RoleId" Category="Contains" />
+    <Link Source="UserAccount_PersonnelId" Target="Personnel_Id" Label="FK_UserAccount_Personnel_PersonnelId" Category="Foreign Key" />
+    <Link Source="UserAccount_RoleId" Target="Role_Id" Label="FK_UserAccount_Role_RoleId" Category="Foreign Key" />
+    <Link Source="dbo" Target="WarehouseLocation" Category="Contains" />
+    <Link Source="WarehouseLocation" Target="WarehouseLocation_Id" Category="Contains" />
+    <Link Source="WarehouseLocation" Target="WarehouseLocation_Code" Category="Contains" />
+    <Link Source="WarehouseLocation" Target="WarehouseLocation_Description" Category="Contains" />
+    <Link Source="dbo" Target="WorkPackage" Category="Contains" />
+    <Link Source="WorkPackage" Target="WorkPackage_Id" Category="Contains" />
+    <Link Source="WorkPackage" Target="WorkPackage_WorkPackageName" Category="Contains" />
+    <Link Source="WorkPackage" Target="WorkPackage_Description" Category="Contains" />
+    <Link Source="WorkPackage" Target="WorkPackage_AircraftModelId" Category="Contains" />
+    <Link Source="WorkPackage" Target="WorkPackage_Duration" Category="Contains" />
+    <Link Source="WorkPackage_AircraftModelId" Target="AircraftModel_Id" Label="FK_WorkPackage_AircraftModel_AircraftModelId" Category="Foreign Key" />
+    <Link Source="dbo" Target="WorkPackageWorkTask" Category="Contains" />
+    <Link Source="WorkPackageWorkTask" Target="WorkPackageWorkTask_WorkPackagesId" Category="Contains" />
+    <Link Source="WorkPackageWorkTask" Target="WorkPackageWorkTask_WorkTasksId" Category="Contains" />
+    <Link Source="WorkPackageWorkTask_WorkPackagesId" Target="WorkPackage_Id" Label="FK_WorkPackageWorkTask_WorkPackage_WorkPackagesId" Category="Foreign Key" />
+    <Link Source="WorkPackageWorkTask_WorkTasksId" Target="WorkTask_Id" Label="FK_WorkPackageWorkTask_WorkTask_WorkTasksId" Category="Foreign Key" />
+    <Link Source="dbo" Target="WorkTask" Category="Contains" />
+    <Link Source="WorkTask" Target="WorkTask_Id" Category="Contains" />
+    <Link Source="WorkTask" Target="WorkTask_WorkTaskName" Category="Contains" />
+    <Link Source="WorkTask" Target="WorkTask_Description" Category="Contains" />
+    <Link Source="WorkTask" Target="WorkTask_Duration" Category="Contains" />
+    <Link Source="WorkTask" Target="WorkTask_AircraftModelId" Category="Contains" />
+    <Link Source="WorkTask_AircraftModelId" Target="AircraftModel_Id" Label="FK_WorkTask_AircraftModel_AircraftModelId" Category="Foreign Key" />
+    <Link Source="dbo" Target="WorkTaskTools" Category="Contains" />
+    <Link Source="WorkTaskTools" Target="WorkTaskTools_WorkTaskId" Category="Contains" />
+    <Link Source="WorkTaskTools" Target="WorkTaskTools_ToolId" Category="Contains" />
+    <Link Source="dbo" Target="WorkTaskToolTypes" Category="Contains" />
+    <Link Source="WorkTaskToolTypes" Target="WorkTaskToolTypes_WorkTaskId" Category="Contains" />
+    <Link Source="WorkTaskToolTypes" Target="WorkTaskToolTypes_ToolTypeId" Category="Contains" />
+    <Link Source="WorkTaskToolTypes_ToolTypeId" Target="ToolTypes_Id" Label="FK_WorkTaskToolTypes_ToolTypes_ToolTypeId" Category="Foreign Key" />
+    <Link Source="WorkTaskToolTypes_WorkTaskId" Target="WorkTask_Id" Label="FK_WorkTaskToolTypes_WorkTask_WorkTaskId" Category="Foreign Key" />
+  </Links>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="Table" ValueLabel="True">
+      <Condition Expression="HasCategory('Table')" />
+      <Setter Property="Background" Value="#FFC0C0C0" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Schema" ValueLabel="True">
+      <Condition Expression="HasCategory('Schema')" />
+      <Setter Property="Background" Value="#FF7F9169" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="PK" ValueLabel="True">
+      <Condition Expression="HasCategory('PK')" />
+      <Setter Property="Background" Value="#FF008000" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="NULL" ValueLabel="True">
+      <Condition Expression="HasCategory('NULL')" />
+      <Setter Property="Background" Value="#FF808040" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="FK" ValueLabel="True">
+      <Condition Expression="HasCategory('FK')" />
+      <Setter Property="Background" Value="#FF8080FF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="NOT NULL" ValueLabel="True">
+      <Condition Expression="HasCategory('NOT NULL')" />
+      <Setter Property="Background" Value="#FFC0A000" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Database" ValueLabel="True">
+      <Condition Expression="HasCategory('Database')" />
+      <Setter Property="Background" Value="#FFFFFFFF" />
+    </Style>
+  </Styles>
+</DirectedGraph>

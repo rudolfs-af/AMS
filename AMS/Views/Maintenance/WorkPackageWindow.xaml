@@ -1,0 +1,92 @@
+﻿<Window x:Class="AMS.Views.Maintenance.WorkPackageWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Work Package"
+        Height="520"
+        Width="420">
+
+	<Grid Margin="10">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+
+			<RowDefinition Height="*"/>
+
+			<RowDefinition Height="Auto"/>
+		</Grid.RowDefinitions>
+
+		<!-- Name -->
+		<TextBlock Text="Name" Margin="0,0,0,0"/>
+		<TextBox x:Name="NameTextBox"
+                 Grid.Row="1"
+                 Margin="0,0,0,5"/>
+
+		<!-- Description -->
+		<TextBlock Text="Description"
+                   Grid.Row="2"
+                   Margin="0,0,0,0"/>
+		<TextBox x:Name="DescriptionTextBox"
+                 Grid.Row="3"
+                 Margin="0,0,0,5"/>
+
+		<!-- Duration -->
+
+
+		<StackPanel Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,5">
+			<TextBlock Text="Duration (hours)"
+                       Grid.Row="4"
+                       VerticalAlignment="Center"
+                       Margin="0,0,5,0"/>
+			<TextBox x:Name="DurationTextBox"
+                     Width="50"
+                     Margin="0,0,10,0"
+                     IsEnabled="False"/>
+			<CheckBox x:Name="OverrideCheckBox"
+                      Content="Override"
+                      Checked="OverrideCheckBox_Checked"
+                      Unchecked="OverrideCheckBox_Unchecked" 
+                      Width="80"
+                      VerticalAlignment="Center"/>
+		</StackPanel>
+
+		<!-- Aircraft Model -->
+		<TextBlock Text="Aircraft Model"
+                   Grid.Row="6"
+                   Margin="0,0,0,0"/>
+		<ComboBox x:Name="AircraftModelComboBox"
+                  Grid.Row="7"
+                  DisplayMemberPath="AircraftModelName"
+                  SelectionChanged="AircraftModelComboBox_SelectionChanged"
+                  Margin="0,0,0,5"/>
+
+		<!-- WorkTasks -->
+		<TextBlock Text="Work Tasks"
+                   Grid.Row="8"
+                   Margin="0,0,0,0"/>
+
+		<ListBox x:Name="WorkTasksListBox"
+                 Grid.Row="8"
+                 Margin="0,20,0,0"
+                 SelectionMode="Multiple"
+                 DisplayMemberPath="WorkTaskName"
+                 SelectionChanged="WorkTasksListBox_SelectionChanged"/>
+
+		<!-- Save -->
+		<Button Content="Save"
+                Grid.Row="9"
+                Margin="0,10,0,0"
+                Click="Save_Click"/>
+	</Grid>
+</Window>
